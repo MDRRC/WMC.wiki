@@ -2,6 +2,19 @@
 
 ### Connections
 
+| NodeMcu | Component |
+| --- | --- |
+| D0 | Push button to ground and 1K resistor to 3V# supply voltage for pullup |
+| D1 | CS ST7735 display|
+| D2 | DC ST7735 display|
+| D3 | SCL ST7735 display|
+| D4 | SDA ST7735 display|
+| D5 | CLK rotary switch|
+| D6 | DATA rotary switch|
+| D7 | Push button rotary switch|
+| D8 | BL ST7735 display|
+| A0 | Analog input for functgion switches, see below.|
+
 ### Used librarys
 * [Event-master](https://github.com/MDRRC/Event-master) for events.
 * [Bounce2](https://github.com/thomasfredericks/Bounce2) for debouncing a switch.
