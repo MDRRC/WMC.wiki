@@ -1,3 +1,4 @@
+![Wifi manual control](https://github.com/MDRRC/WMC/blob/master/Images/wmc.jpg)
 
 ### Used librarys
 * [Event-master](https://github.com/MDRRC/Event-master) for events.
