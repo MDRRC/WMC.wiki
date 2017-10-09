@@ -1,5 +1,7 @@
 ![Wifi manual control](https://github.com/MDRRC/WMC/blob/master/Images/wmc.jpg)
 
+### Connections
+
 ### Used librarys
 * [Event-master](https://github.com/MDRRC/Event-master) for events.
 * [Bounce2](https://github.com/thomasfredericks/Bounce2) for debouncing a switch.
