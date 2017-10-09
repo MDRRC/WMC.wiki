@@ -13,7 +13,7 @@
 | D6 | DATA rotary switch|
 | D7 | Push button rotary switch|
 | D8 | BL ST7735 display|
-| A0 | Analog input for functgion switches, see below.|
+| A0 | Analog input for function switches, see below.|
 
 ### Used librarys
 * [Event-master](https://github.com/MDRRC/Event-master) for events.
