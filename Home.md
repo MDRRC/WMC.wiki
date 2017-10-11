@@ -16,6 +16,7 @@
 | A0 | Analog input for function switches, see below.|
 
 ### Used librarys
+* [Z21 Slave](https://github.com/MDRRC/Z21Slave) for Z21 protocol.
 * [Event-master](https://github.com/MDRRC/Event-master) for events.
 * [Bounce2](https://github.com/thomasfredericks/Bounce2) for debouncing a switch.
 * [Adafruit-ST7735-Library](https://github.com/adafruit/Adafruit-ST7735-Library) to control the display.
