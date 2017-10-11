@@ -1,4 +1,23 @@
+With some cheap components a simple Wifi based manual control can be made for the Z21 protocol. 
+The NodeMcu can be programmed with the Arduino environment, you need to install support for the ESP8266 into the Arduino environment. 
+
 ![Wifi manual control](https://github.com/MDRRC/WMC/blob/master/Images/wmc.jpg)
+
+### How to use.
+
+The push button on D0 is the on/off button. 
+
+### Add locs
+
+* Make sure power off is displayed. 
+* Press the push button of the pulse switch for at least 4 seconds.
+* A menu appears, press button 1 to add locs.
+* Turn the pulse switch to select the loc address. With the buttons adresses can be increased with 1,10,100 and 1000.  With button 0 the address can be reset to 1. 
+* If address is OK, press the pulse switch button. 
+* If the address turns into a red color then the address is already present in Wmc.
+* Now assign functions to the buttons. Turn the pulse switch, when the function is OK press the applicable button. Button 0 can only have light. 
+* To store the added loc press the push button of the pulse switch.
+* To exit adding locs press the on/off button.
 
 ### Connections
 
