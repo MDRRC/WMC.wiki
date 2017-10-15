@@ -6,6 +6,12 @@ The NodeMcu can be programmed with the Arduino environment, you need to install 
 ### How to use.
 
 The push button on D0 is the on/off button. 
+To select another locomotive push and turn the pulse switch to select an programmed locomotive.
+
+ * If the power is on turn the pulse switch left/right to control the speed.
+ * Short press of pulse switch is stop.
+ * Long press of pulse switch is revert direction.
+ * Pressing one of the functions buttons toggles the programmed function.
 
 ### Add locs
 
@@ -18,6 +24,23 @@ The push button on D0 is the on/off button.
 * Now assign functions to the buttons. Turn the pulse switch, when the function is OK press the applicable button. Button 0 can only have light. 
 * To store the added loc press the push button of the pulse switch.
 * To exit adding locs press the on/off button.
+
+### Change functions
+
+ * From the menu select change.
+ * Push and turn pulse switch to select the locomotive.
+ * Turn the pulse switch to the desired function.
+ * Press the applicable function button. 
+ * Press the switch of the pulse switch to store the data.
+ * The loc address will turn yellow inidicating the change is stored. 
+ * To exit changing functions of locs press the on/off button.
+
+### Delete a loc.
+
+ * From the menu select delete.
+ * Press and turn the pulse switch to select the locomotive to be removed.
+ * Press the pulse switch button to remove the loc. 
+ * To exit delecting locs press the on/off button.
 
 ### Connections
 
