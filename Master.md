@@ -57,6 +57,8 @@ To select another locomotive push and turn the pulse switch to select an program
 | D8 | BL ST7735 display|
 | A0 | Analog input for function switches, see below.|
 
+![Analog swithes](https://github.com/MDRRC/WMC/blob/master/Images/analog_switches.jpg)
+
 ### Used librarys
 * [Event-master](https://github.com/MDRRC/Event-master) for events.
 * [Z21 Slave](https://github.com/MDRRC/Z21Slave) for Z21 protocol.
