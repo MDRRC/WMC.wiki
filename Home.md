@@ -8,9 +8,9 @@ The WMC is not (yet) tested with a (z)/Z21 Wifi command station, only with [MDRR
 ### How to use.
 
 The push button on D0 is the on/off button. 
-To select another locomotive push and turn the pulse switch to select an programmed locomotive.
+To select another locomotive push and turn the pulse switch to select a programmed locomotive.
 
- * If the power is on turn the pulse switch left/right to control the speed.
+ * If the power is on turn the pulse switch left/right to control the speed of the selected locomotive.
  * Short press of pulse switch is stop.
  * Long press of pulse switch is revert direction.
  * Pressing one of the functions buttons toggles the programmed function.
@@ -23,7 +23,7 @@ To select another locomotive push and turn the pulse switch to select an program
 * Turn the pulse switch to select the loc address. With the buttons adresses can be increased with 1,10,100 and 1000.  With button 0 the address can be reset to 1. 
 * If address is OK, press the pulse switch button. 
 * If the address turns into a red color then the address is already present in Wmc.
-* Now assign functions to the buttons. Turn the pulse switch, when the function is OK press the applicable button. Button 0 can only have light. 
+* Now assign functions to the buttons. Turn the pulse switch, when the function is OK press the applicable function buttonbutton. Button 0 can only have light. 
 * To store the added loc press the push button of the pulse switch.
 * To exit adding locs press the on/off button.
 
