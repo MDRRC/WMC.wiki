@@ -44,6 +44,10 @@ To select another locomotive push and turn the pulse switch to select a programm
  * Press the pulse switch button to remove the loc. 
  * To exit delecting locs press the on/off button.
 
+### Command line interface.
+Instead of pushing and turning to add locs it can also be performed with a command line interface. With [Putty](http://www.putty.org/) or [Realterm](https://sourceforge.net/projects/realterm/) as example, open the serialo port of the NodeMcu, baudrate 115200. Type Help to get an overvbiew of the comnmnds. 
+
+
 ### Connections
 
 | NodeMcu | Component |
