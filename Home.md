@@ -1,7 +1,7 @@
-With some cheap components a simple Wifi based manual control can be made for the Z21 protocol. 
+With some cheap components a simple Wifi based manual control can be made for the [Z21 protocol](http://www.z21.eu/en). 
 The NodeMcu can be programmed with the Arduino environment, you need to install support for the ESP8266 into the Arduino environment. 
 
-The WMC is not (yet) tested with a (z)/Z21 Wifi command station, only with [MDRRC](http://members.home.nl/robert.evers/mdrrc2.htm) and a quick test with [DIY Z21 Emulator](https://www.gscalecentral.net/threads/diy-emulator-of-z21-command-station-based-on-arduino-for-20.305794/). 
+The WMC is not (yet) tested with a [Roco ](http://www.roco.cc/en/home/index.html)(z)/Z21 Wifi command station, only with [MDRRC](http://members.home.nl/robert.evers/mdrrc2.htm) and a quick test with [DIY Z21 Emulator](https://www.gscalecentral.net/threads/diy-emulator-of-z21-command-station-based-on-arduino-for-20.305794/). 
 
 ![Wifi manual control](https://github.com/MDRRC/WMC/blob/master/Images/wmc.jpg)
 
