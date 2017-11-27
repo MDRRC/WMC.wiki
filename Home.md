@@ -66,7 +66,7 @@ Instead of pushing and turning to add locs it can also be performed with a comma
 ![Analog switches](https://github.com/MDRRC/WMC/blob/a622aba46bae2770dd560caa6b7b62cf4aec981a/Images/analog_switches.jpg)
 
 ### Used librarys
-* [WmcApp](https://github.com/MDRRC/WmcApp) the state machine of the application.
+* [WmcStm](https://github.com/MDRRC/WmcStm) the state machine of the application.
 * [TinyFSM](https://digint.ch/tinyfsm/download.html) or [TinyFsm](https://github.com/digint/tinyfsm)for state machine framework.
 * [Z21 Slave](https://github.com/MDRRC/Z21Slave) for Z21 protocol.
 * [Bounce2](https://github.com/thomasfredericks/Bounce2) for debouncing a switch.
