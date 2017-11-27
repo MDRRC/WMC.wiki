@@ -67,7 +67,7 @@ Instead of pushing and turning to add locs it can also be performed with a comma
 
 ### Used librarys
 * [WmcStm](https://github.com/MDRRC/WmcStm) the state machine of the application.
-* [TinyFsm](https://github.com/digint/tinyfsm)for state machine framework.
+* [TinyFsm](https://github.com/digint/tinyfsm) for state machine framework.
 * [Z21 Slave](https://github.com/MDRRC/Z21Slave) for Z21 protocol.
 * [Bounce2](https://github.com/thomasfredericks/Bounce2) for debouncing a switch.
 * [Adafruit-ST7735-Library](https://github.com/adafruit/Adafruit-ST7735-Library) to control the display.
