@@ -7,6 +7,7 @@ The WMC is not (yet) tested with a [Roco ](http://www.roco.cc/en/home/index.html
 
 ### How to use.
 
+First program the SSID (Wifi) name and password using the command line interface, see below. 
 The push button on D0 is the on/off button. 
 To select another locomotive push and turn the pulse switch to select a programmed locomotive.
 
@@ -45,7 +46,8 @@ To select another locomotive push and turn the pulse switch to select a programm
  * To exit delecting locs press the on/off button.
 
 ### Command line interface.
-Instead of pushing and turning to add locs it can also be performed with a command line interface. With [Putty](http://www.putty.org/) or [Realterm](https://sourceforge.net/projects/realterm/) as example, open the serial port of the NodeMcu, baudrate 115200. Type Help to get an overvbiew of the comnmnds. 
+Instead of pushing and turning to add locs it can also be performed with a command line interface. Also the SSID (Wfi) name and password can be entered to conenct to your favorite wireless network. 
+With [Putty](http://www.putty.org/) or [Realterm](https://sourceforge.net/projects/realterm/) as example, open the serial port of the NodeMcu, baudrate 115200. Type help to get an overvbiew of the comnmnds. 
 
 
 ### Connections
