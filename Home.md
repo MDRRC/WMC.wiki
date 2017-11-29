@@ -47,7 +47,7 @@ To select another locomotive push and turn the pulse switch to select a programm
  * To exit delecting locs press the on/off button.
 
 ### Command line interface.
-Instead of pushing and turning to add locs it can also be performed with a command line interface. Also the SSID (Wfi) name and password can be entered to conenct to your favorite wireless network. 
+Instead of pushing and turning to add locs it can also be performed with a command line interface. Also the SSID (Wifi) name, password and IP address if the Z21 control to connect to must be entered to connect to your favorite wireless network. 
 With [Putty](http://www.putty.org/) or [Realterm](https://sourceforge.net/projects/realterm/) as example, open the serial port of the NodeMcu, baudrate 115200. Type help to get an overvbiew of the comnmnds. 
 
 
