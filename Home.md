@@ -66,7 +66,7 @@ With [Putty](http://www.putty.org/) or [Realterm](https://sourceforge.net/projec
 | D8 | BL ST7735 display|
 | A0 | Analog input for function switches, see below.|
 
-![Analog switches](https://github.com/MDRRC/WMC/blob/a622aba46bae2770dd560caa6b7b62cf4aec981a/Images/analog_switches.jpg)
+![Analog switches](https://github.com/MDRRC/WMC/blob/master/Images/analog_switches.jpg)
 
 ### Used librarys
 * [WmcStm](https://github.com/MDRRC/WmcStm) the state machine of the application.
