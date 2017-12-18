@@ -64,14 +64,14 @@ With [Putty](http://www.putty.org/) or [Realterm](https://sourceforge.net/projec
 | NodeMcu | Component |
 | --- | --- |
 | D0 | Push button to ground and 1K resistor to 3V3 supply voltage for pullup |
-| D1 | CS ST7735 display|
-| D2 | DC ST7735 display|
+| D1 | DC ST7735 display|
+| D2 | RES ST7735 display|
 | D3 | SCL ST7735 display|
 | D4 | SDA ST7735 display|
 | D5 | CLK rotary switch|
 | D6 | DATA rotary switch|
 | D7 | Push button rotary switch|
-| D8 | BL ST7735 display|
+| D8 | CS ST7735 display|
 | A0 | Analog input for function switches, see below.|
 
 ![Analog switches](https://github.com/MDRRC/WMC/blob/master/Images/analog_switches.jpg)
