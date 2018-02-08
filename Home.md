@@ -10,13 +10,14 @@ The WMC is not (yet) tested with a [Roco ](http://www.roco.cc/en/home/index.html
 First program the SSID (Wifi) name, Wifi password and the Z21 control IP address using the command line interface, see below. 
 
 The push button on D0 is the on/off button. 
-To select another locomotive push and turn the pulse switch to select a programmed locomotive.
 
  * If the power is on turn the pulse switch left/right to control the speed of the selected locomotive.
  * Short press of pulse switch is stop.
  * Long press of pulse switch is revert direction.
  * Pressing one of the functions buttons toggles the programmed function.
  * By pressing S5 the turnout mode is entered.
+ * To select another locomotive push and turn the pulse switch to select a programmed locomotive.
+ * If a selected loc is already in use by another device the loc symbol on the screen will turn yellow. 
 
 ### Turnout mode
 
