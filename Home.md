@@ -60,10 +60,12 @@ The push button on D0 is the on/off button.
  * To exit delecting locs press the on/off button.
 
 ### Command line interface.
-Instead of pushing and turning to add locs it can also be performed with a command line interface. Also the command lineinterface alloows you to set 
-* SSID (Wifi) name
-* Wifi password 
-* IP address if the Z21 control to connect to
+Instead of pushing and turning to add locs it can also be performed with a command line interface. Also the command line interface allows you to 
+* Delete a loc
+* Change assingned functions to buttons of a loc. 
+* Set SSID (Wifi) name
+* Set Wifi password 
+* Set IP address if the Z21 control to connect to
 * Switch between static and dynamic IP address of the WMC itself. When in static mode you need to enter the ip address of the WMC, the gateway address and the subnet mask. 
 
 With [Putty](http://www.putty.org/) or [Realterm](https://sourceforge.net/projects/realterm/) as example, open the serial port of the NodeMcu, baudrate 115200. Type help to get an overview of the commands. 
