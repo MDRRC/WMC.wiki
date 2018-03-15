@@ -64,7 +64,8 @@ Instead of pushing and turning to add locs it can also be performed with a comma
 * SSID (Wifi) name
 * Wifi password 
 * IP address if the Z21 control to connect to
-* Switch between static and dynamic IP address of the WMC itself. 
+* Switch between static and dynamic IP address of the WMC itself. When in static mode you need to enter the ip address of the WMC, the gateway address and the subnet mask. 
+
 With [Putty](http://www.putty.org/) or [Realterm](https://sourceforge.net/projects/realterm/) as example, open the serial port of the NodeMcu, baudrate 115200. Type help to get an overview of the commands. 
 
 
