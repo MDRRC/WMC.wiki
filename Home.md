@@ -114,5 +114,6 @@ With [Putty](http://www.putty.org/) or [Realterm](https://sourceforge.net/projec
 * [WmcTft](https://github.com/MDRRC/WmcTft) for graphics within the Wmc application.
 * [Adafruit-GFX-Library](https://github.com/adafruit/Adafruit-GFX-Library) for graphic control of the display.
 * [LocLib](https://github.com/MDRRC/LocLib) for handling locomotive data within the Wmc application.
+* [WmcCv](https://github.com/MDRRC/WmcCv) for changing CV's. 
 
 
