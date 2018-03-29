@@ -1,4 +1,8 @@
-With some cheap components a simple Wifi based manual control can be made for the [Z21 protocol](http://www.z21.eu/en). It is possible to control locomotives and turnouts (accesory decoders). 
+With some cheap components a simple Wifi based manual control can be made for the [Z21 protocol](http://www.z21.eu/en). It is possible to 
+* Control speed, direction and functions of locomotives.
+* Set turnouts (accesoiry decoders). 
+* Program CV's of locomotive decoders.
+
 The NodeMcu can be programmed with the Arduino environment, you need to install support for the ESP8266 into the Arduino environment. (BTW, use at own risk!!!!). The display is a 128*128 pixel ST7735 LCD. 
 
 The WMC is not (yet) tested with a [Roco ](http://www.roco.cc/en/home/index.html)(z)/Z21 Wifi command station, only with 
@@ -58,6 +62,18 @@ The push button on D0 is the on/off button.
  * Press and turn the pulse switch to select the locomotive to be removed.
  * Press the pulse switch button to remove the loc. 
  * To exit delecting locs press the on/off button.
+
+### Program CV's.
+
+ * From the menu select 4 CV Prog.
+ * Turn pulse switch to change CV number and/or press buttons 1 .. 3 to increase value.
+ * To reset CV number press button 0.
+ * After entering CV number press > 1sec on pulse switch push button (and release), value will be read.
+ * After CV value is read turn pulse switch to change CV number and/or press buttons 1 .. 3 to increase value.
+ * To reset CV value press button 0.
+ * After entering CV value press > 1sec on pulse switch push button (and release), value will be written.
+ * Short press results in going back from CV value to CV number or when entering CV number to main menu. 
+ * Pushing power button while entering CV number or CV value results in going back to main menu. 
 
 ### Command line interface.
 Instead of pushing and turning to add locs it can also be performed with a command line interface. Also the command line interface allows you to 
