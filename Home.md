@@ -1,7 +1,7 @@
 With some cheap components a simple Wifi based manual control can be made for the [Z21 protocol](http://www.z21.eu/en). It is possible to 
 * Control speed, direction and functions of locomotives.
 * Set turnouts (accesoiry decoders). 
-* Program CV's of locomotive decoders.
+* Program CV's of locomotive decoders (Programming track and Programming On Main).
 
 The NodeMcu can be programmed with the Arduino environment, you need to install support for the ESP8266 into the Arduino environment. (BTW, use at own risk!!!!). The display is a 128*128 pixel ST7735 LCD. 
 
@@ -20,9 +20,10 @@ First program the SSID (Wifi) name, Wifi password and the Z21 control IP address
 The push button on D0 is the on/off button. 
 
  * If the power is on turn the pulse switch left/right to control the speed of the selected locomotive.
- * Short press of pulse switch is stop.
- * Long press of pulse switch is revert direction.
- * Pressing one of the functions buttons toggles the programmed function.
+ * Short press (~200msec) and release of pulse switch is stop of locomotive.
+ * Normal press (~1sec) and release of pulse switch is revert direction of locomotive.
+ * Long press (> 3sec) and release of pulse switch is POM programming mode for locomotives.
+ * Pressing one of the functions buttons toggles the programmed function when the button is released.
  * By pressing S5 the turnout mode is entered.
  * To select another locomotive push and turn the pulse switch to select a programmed locomotive.
  * If a selected loc is already in use by another device the loc symbol on the screen will turn yellow. 
@@ -63,10 +64,10 @@ The push button on D0 is the on/off button.
  * Press the pulse switch button to remove the loc. 
  * To exit delecting locs press the on/off button.
 
-### Program CV's.
+### Program CV's on programming track
 
  * From the menu select 4 CV Prog.
- * Turn pulse switch to change CV number and/or press buttons 1 .. 3 to increase value.
+ * Turn the pulse switch to change CV number and/or press buttons 1 .. 3 to increase value.
  * To reset CV number press button 0.
  * After entering CV number press > 1sec on pulse switch push button (and release), value will be read.
  * After CV value is read turn pulse switch to change CV number and/or press buttons 1 .. 3 to increase value.
@@ -74,6 +75,10 @@ The push button on D0 is the on/off button.
  * After entering CV value press > 1sec on pulse switch push button (and release), value will be written.
  * Short press results in going back from CV value to CV number or when entering CV number to main menu. 
  * Pushing power button while entering CV number or CV value results in going back to main menu. 
+
+### Program CV's using POM
+ * Procedure is the same as above, but the locomotive added needs to be entered first.
+ * The cv value will NOT be read.
 
 ### Command line interface.
 The (simple) command line interface allows you to 
