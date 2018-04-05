@@ -24,7 +24,7 @@ The push button on D0 is the on/off button.
  * Normal press (~1sec) and release of pulse switch is revert direction of locomotive.
  * Long press (> 3sec) and release of pulse switch is POM programming mode for locomotives.
  * Pressing one of the functions buttons toggles the programmed function when the button is released.
- * By pressing S5 the turnout mode is entered.
+ * By pressing S5 and releasing it the turnout mode is entered.
  * To select another locomotive push and turn the pulse switch to select a programmed locomotive.
  * If a selected loc is already in use by another device the loc symbol on the screen will turn yellow. 
 
