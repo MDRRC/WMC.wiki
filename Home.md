@@ -8,8 +8,8 @@ The NodeMcu can be programmed with the Arduino environment, you need to install 
 The WMC is not (yet) tested with a [Roco ](http://www.roco.cc/en/home/index.html)(z)/Z21 Wifi command station, only with 
 
  * [MDRRC-II](http://members.home.nl/robert.evers/mdrrc2.htm)
- * [DIY Z21 Emulator](https://www.gscalecentral.net/threads/diy-emulator-of-z21-command-station-based-on-arduino-for-20.305794/). 
- * [DigiKeys DR 5000](https://www.digikeijs.nl/dr5000adj-dcc-multi-bus-centrale.html)
+ * [DIY Z21 Emulator (CV / POM not tested)](https://www.gscalecentral.net/threads/diy-emulator-of-z21-command-station-based-on-arduino-for-20.305794/). 
+ * [DigiKeys DR 5000 (CV / POM not tested)](https://www.digikeijs.nl/dr5000adj-dcc-multi-bus-centrale.html)
 
 ![Wifi manual control](https://github.com/MDRRC/WMC/blob/master/Images/wmc.jpg)
 
