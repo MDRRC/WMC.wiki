@@ -108,7 +108,7 @@ With [Putty](http://www.putty.org/) or [Realterm](https://sourceforge.net/projec
 | D8 | CS ST7735 display|
 | A0 | Analog input for function switches, see below.|
 
-![Analog switches](https://github.com/MDRRC/WMC/blob/master/Images/analog_switches.jpg)
+Schematic see [here.](https://github.com/MDRRC/WMC/blob/master/Hardware/wmc_schematic.pdf)
 
 ### Used librarys
 * [WmcStm](https://github.com/MDRRC/WmcStm) the state machine of the application.
