@@ -60,8 +60,8 @@ The push button on D0 is the on/off button.
 ### Delete a loc.
 
  * From the menu select delete.
- * Press and turn the pulse switch to select the locomotive to be removed.
- * Press the pulse switch button to remove the loc. 
+ * turn the pulse switch to select the locomotive to be removed.
+ * Press the pulse switch button >1 seond and release it to remove the loc. 
  * To exit delecting locs press the on/off button.
 
 ### Program CV's on programming track
