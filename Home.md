@@ -41,7 +41,7 @@ The push button on D0 is the on/off button.
 ### Add locs
 
 * Make sure power off is displayed. 
-* Press the push button of the pulse switch for at least 4 seconds.
+* Press the push button of the pulse switch for at least 3 seconds and release it.
 * A menu appears, press button 1 to add locs.
 * Turn the pulse switch to select the loc address. With the buttons adresses can be increased with 1,10,100 and 1000.  With button 0 the address can be reset to 1. 
 * If address is OK, press the pulse switch button. 
