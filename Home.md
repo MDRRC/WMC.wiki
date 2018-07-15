@@ -6,7 +6,7 @@ With some cheap components a simple Wifi based manual control can be made for th
 The NodeMcu can be programmed with the Arduino environment, you need to install support for the ESP8266 into the Arduino environment. 
 The ESP8266 can also be programmed directly using the generated bin file, how see [here.](https://github.com/MDRRC/WMC/blob/master/Hardware/WMC.pdf)(BTW, use at own risk!!!!). 
 
-The display is a 128*128 pixel ST7735 LCD. A dutch language manual is located [here](https://github.com/MDRRC/WMC/blob/master/Hardware/Beschrijving%20werking%20WMC%20NL.pdf) and created by [Paul.](http://members.home.nl/pamali/)
+The display is a 128*128 pixel ST7735 LCD. A dutch language manual is located [here](https://github.com/MDRRC/WMC/blob/master/Hardware/Beschrijving%20werking%20WMC%20NL.pdf) and created by [Paul.](http://members.home.nl/pamali/). A German language description can also be found on [Pauls homepage](http://members.home.nl/pamali/treinmenuDE/treinmenuD.htm)
 
 The WMC is not (yet) tested with a [Roco ](http://www.roco.cc/en/home/index.html)(z)/Z21 Wifi command station, only with 
 
