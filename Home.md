@@ -8,11 +8,20 @@ The ESP8266 can also be programmed directly using the generated bin file, how se
 
 The display is a 128*128 pixel ST7735 LCD. A dutch language manual is located [here](https://github.com/MDRRC/WMC/blob/master/Hardware/Beschrijving%20werking%20WMC%20NL.pdf) and created by [Paul.](http://members.home.nl/pamali/). A German language description can also be found on [Pauls homepage](http://members.home.nl/pamali/treinmenuDE/treinmenuD.htm)
 
-The WMC is not (yet) tested with a [Roco ](http://www.roco.cc/en/home/index.html)(z)/Z21 Wifi command station, only with 
+The WMC is not (yet) tested with a 
+
+ * [Roco ](http://www.roco.cc/en/home/index.html)(z)/Z21 Wifi command station
+
+Does not work (yet) with
+
+ * [RocRail wmz21](https://wiki.rocrail.net/doku.php?id=roco:roco-wmz21-en)
+
+Only with 
 
  * [MDRRC-II](http://members.home.nl/robert.evers/mdrrc2.htm)
  * [DIY Z21 Emulator (CV / POM not tested)](https://www.gscalecentral.net/threads/diy-emulator-of-z21-command-station-based-on-arduino-for-20.305794/). 
  * [DigiKeys DR 5000 (CV / POM not tested)](https://www.digikeijs.nl/dr5000adj-dcc-multi-bus-centrale.html)
+
 
 ![Wifi manual control](https://github.com/MDRRC/WMC/blob/master/Images/wmc.jpg)
 
