@@ -23,7 +23,7 @@ Only with
  * [DigiKeys DR 5000 (CV / POM not tested)](https://www.digikeijs.nl/dr5000adj-dcc-multi-bus-centrale.html)
 
 
-![Wifi manual control](https://github.com/MDRRC/WMC/blob/master/Images/wmc.jpg)
+![Wifi manual control](https://github.com/MDRRC/WMC/blob/master/Images/wmc_locname.jpg)
 
 ### How to use.
 
