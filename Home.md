@@ -95,7 +95,7 @@ The push button on D0 is the on/off button.
 ### Command line interface.
 The (simple) command line interface allows you to 
 * Add a loc.
-* Add  ro change the name of a locomotive, maximum length 10 characters.
+* Add or change the name of a locomotive, maximum length 10 characters.
 * Delete a loc.
 * Change assigned functions to buttons of a loc. 
 * Set SSID (Wifi) name.
