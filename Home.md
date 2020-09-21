@@ -134,4 +134,8 @@ Schematic see [here.](https://github.com/MDRRC/WMC/blob/master/Hardware/wmc_sche
 * [LocLib](https://github.com/MDRRC/LocLib) for handling locomotive data within the Wmc application.
 * [WmcCv](https://github.com/MDRRC/WmcCv) for changing CV's. 
 
+### Sloeber settings
+I use [Sloeber](https://eclipse.baeyens.it/) to code, compile and flash. The settings I use are shwon in image below (COM port may be different).
+![Sloeber settings](https://github.com/MDRRC/WMC/blob/master/Images/sloeber_settings.JPG).
+
 
