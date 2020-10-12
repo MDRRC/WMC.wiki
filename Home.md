@@ -25,6 +25,8 @@ Only with
 
 ![Wifi manual control](https://github.com/MDRRC/WMC/blob/master/Images/wmc_locname.jpg)
 
+![Wifi manual control](https://github.com/MDRRC/WMC/blob/master/Images/wmc_back.PNG)
+
 ### How to use.
 
 First program the SSID (Wifi) name, Wifi password and the Z21 control IP address using the command line interface, see below. 
