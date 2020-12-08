@@ -21,7 +21,7 @@ Only with
  * [MDRRC-II](http://members.home.nl/robert.evers/mdrrc2.htm)
  * [DIY Z21 Emulator (CV / POM not tested)](https://www.gscalecentral.net/threads/diy-emulator-of-z21-command-station-based-on-arduino-for-20.305794/). 
  * [DigiKeys DR 5000 (CV / POM not tested)](https://www.digikeijs.nl/dr5000adj-dcc-multi-bus-centrale.html). 
-   * Set the decoder steps to 28 of the locomotive(s) to be controlled with WMC to to have a workable speed control, seems de DR5000 has 128 speed steps as default for a locomotive.
+   * Set the decoder steps to 28 in the DR5000 of the locomotive(s) to be controlled with WMC to to have a workable speed control, seems de DR5000 has 128 speed steps as default for a locomotive.
 
 
 ![Wifi manual control](https://github.com/MDRRC/WMC/blob/master/Images/wmc_locname.jpg)
