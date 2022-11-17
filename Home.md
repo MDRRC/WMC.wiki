@@ -94,6 +94,7 @@ The push button on D0 is the on/off button.
 ### Program CV's using POM
  * Procedure is the same as above, but the locomotive added needs to be entered first.
  * The cv value will NOT be read.
+ * When the central command is active, CV's using POM can be changed by pressing the rotatry swiotch >3 seconds and release it. The POM screen will appear allowing changing CV's of a specefic loc on the main track.
 
 ### Command line interface.
 The (simple) command line interface allows you to 
